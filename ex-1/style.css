@@ -1,1 +1,33 @@
-/* Start coding here */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Sarabun", sans-serif;
+}
+
+.blog-title {
+    width: 100vw;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    padding-left: 55px;
+    font-size: 2rem;
+    color: rgba(24, 59, 86, 1);
+    background-color: rgba(146, 170, 189, 1);
+}
+.blog-post { 
+    width: 536px;
+    margin: 55px;
+    padding: 30px 24px;
+    border: 3px solid rgba(24, 59, 86, 1);
+    background-color: rgba(228, 233, 237, 1);
+ }
+.post-title { 
+    color:rgba(24, 59, 86, 1);
+ }
+.post-image { 
+    margin: 10px 0px;
+ }
+.post-description {
+    color: rgba(24, 59, 86, 1);
+}
