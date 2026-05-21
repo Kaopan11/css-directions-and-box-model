@@ -1,1 +1,38 @@
-/* Start coding here */
+/* 1. รีเซ็ตค่าเริ่มต้นและใช้ Box-sizing เพื่อให้คำนวณขนาดกล่องง่ายขึ้น */
+* {
+    box-sizing: border-box;
+  }
+  
+  /* 2. ชั้นนอกสุด (lightgrey 16px) */
+  body {
+    margin: 0;
+    height: 100vh;
+    /* กำหนดพื้นหลังเป็นสีเทาอ่อน และดันกล่องด้านในเข้ามา 16px 
+       ทำให้เกิดเป็น "กรอบสีเทาอ่อน" หนา 16px */
+    background-color: lightgrey;
+    padding: 16px;
+  }
+  
+  /* 3. ชั้นกลาง (black 16px และ crimson 24px) */
+  div {
+    height: 100%;
+    /* สร้างเส้นขอบสีดำ หนา 16px */
+    border: 16px solid black;
+    /* กำหนดพื้นหลังเป็นสีแดง และดันกล่องด้านใน (h1) เข้ามาอีก 24px 
+       ทำให้เกิดเป็น "พื้นที่สีแดง" หนา 24px ด้านในเส้นขอบสีดำ */
+    background-color: crimson;
+    padding: 24px;
+  }
+  
+  /* 4. ชั้นในสุด (khaki และข้อความ TechUp) */
+  h1 {
+    margin: 0;
+    height: 100%;
+    /* กำหนดพื้นที่ด้านในสุดเป็นสีเหลืองกากี */
+    background-color: khaki;
+    /* จัดการข้อความตามโจทย์ */
+    font-size: 72px;
+    text-align: center;
+    /* ใช้ Padding ในการสร้างระยะห่างจากขอบด้านบน 30px โดยที่พื้นหลังสียังคงอยู่ */
+    padding-top: 30px;
+  }
