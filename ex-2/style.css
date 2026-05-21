@@ -1,1 +1,23 @@
-/* Start coding here */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.outer-box {
+  height: 100vh;
+  padding: 16px;
+  border: 16px solid lightgray;
+  background-color: black;
+}
+
+.inner-box {
+  height: 100%;
+  border: 24px solid crimson;
+  background-color: khaki;
+  text-align: center;
+}
+
+.brand-title {
+  font-size: 72px;
+}
